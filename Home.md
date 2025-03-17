@@ -1,0 +1,32 @@
+[[Fomenko,Fuchs]Homotopical_Topology(2016).pdf](https://www.cimat.mx/~gil/docencia/2020/topologia_diferencial/[Fomenko,Fuchs]Homotopical_Topology(2016).pdf)
+
+[Bestiary Topological Objects](https://ncatlab.org/nlab/files/Strickland-BestiaryTopological.pdf)
+
+[Is there a functorial proof that Eilenberg-MacLane spaces are unique up to homotopy equivalence?](https://mathoverflow.net/questions/48839/is-there-a-functorial-proof-that-eilenberg-maclane-spaces-are-unique-up-to-homot)
+
+[Homology 3-spheres](https://stanford.edu/~sfh/homosphere.pdf)
+
+[Smooth homology spheres and their fundamental groups](https://www.ams.org/journals/tran/1969-144-00/S0002-9947-1969-0253347-3/S0002-9947-1969-0253347-3.pdf) by Michel A. Kervaire
+
+[Baues-HomotopyTypes.pdf](https://ncatlab.org/nlab/files/Baues-HomotopyTypes.pdf)
+
+[A Student’s Guide to Symplectic Spaces, Grassmannians and Maslov Index](https://ncatlab.org/nlab/files/PiccioneTausk-SymplecticSpaces.pdf)
+> Chapter 3. Topics of Algebraic Topology 71
+> 3.1. The fundamental groupoid and the fundamental group 71
+> 3.1.1. The Seifert–van Kampen theorem for the fundamental groupoid 75
+> 3.1.2. Stability of the homotopy class of a curve 77
+> 3.2. The homotopy exact sequence of a fibration 80
+> 3.2.1. Applications to the theory of classical Lie groups 92
+> 3.3. Singular homology groups 99
+> 3.3.1. The Hurewicz’s homomorphism 109
+> Exercises for Chapter 3
+
+[Computational Algebraic Topology Hilary Term 2012](https://people.maths.ox.ac.uk/tillmann/CATlectures.pdf)
+
+[NOTES ON FIBER BUNDLES](https://math.uchicago.edu/~dannyc/courses/alg_topol_2013/F_bundle_notes.pdf)
+
+Norman Steenrod, [Cohomology operations, and obstructions to extending continuous functions](https://www.maths.ed.ac.uk/~v1ranick/papers/steen6.pdf)
+
+[Math 752 Topology Lecture Notes](https://people.math.wisc.edu/~lmaxim/752notes.pdf)
+
+[Slice Knots: Knot Theory in the 4th Dimension](https://ncatlab.org/nlab/files/TeichnerRoberts-SliceKnots.pdf)
