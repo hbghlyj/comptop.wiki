@@ -30,3 +30,5 @@ Norman Steenrod, [Cohomology operations, and obstructions to extending continuou
 [Math 752 Topology Lecture Notes](https://people.math.wisc.edu/~lmaxim/752notes.pdf)
 
 [Slice Knots: Knot Theory in the 4th Dimension](https://ncatlab.org/nlab/files/TeichnerRoberts-SliceKnots.pdf)
+
+[VECTOR BUNDLES AND STIEFEL-WHITNEY CLASSES](https://math.uchicago.edu/~may/REU2023/REUPapers/Houston.pdf)
