@@ -32,3 +32,5 @@ Norman Steenrod, [Cohomology operations, and obstructions to extending continuou
 [Slice Knots: Knot Theory in the 4th Dimension](https://ncatlab.org/nlab/files/TeichnerRoberts-SliceKnots.pdf)
 
 [VECTOR BUNDLES AND STIEFEL-WHITNEY CLASSES](https://math.uchicago.edu/~may/REU2023/REUPapers/Houston.pdf)
+
+https://analysis-situs.math.cnrs.fr/La-variete-dodecaedrique-de-Poincare-comme-revetement-de-l-hypersphere-ramifie-au-dessus-du-noeud.html
