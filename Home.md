@@ -1,3 +1,10 @@
+[rolfsen knots and links](https://www.maths.ed.ac.uk/~v1ranick/papers/rolfsen.pdf)
+[Visualization of Seifert Surfaces](https://www.maths.ed.ac.uk/~v1ranick/papers/vanwijk.pdf)
+
+[On Eilenberg-MacLanes Spaces (Term paper for Math 272a) Xi Yin](https://web.archive.org/web/20180821213836/http://www.people.fas.harvard.edu/~xiyin/Site/Notes_files/AT.pdf)
+
+[Homotopy Theory Eilenberg-MacLane spaces and cohomology](https://uregina.ca/~franklam/Math527/Math527_0329.pdf)
+
 [[Fomenko,Fuchs]Homotopical_Topology(2016).pdf](https://www.cimat.mx/~gil/docencia/2020/topologia_diferencial/[Fomenko,Fuchs]Homotopical_Topology(2016).pdf)
 
 [Bestiary Topological Objects](https://ncatlab.org/nlab/files/Strickland-BestiaryTopological.pdf)
