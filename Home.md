@@ -3,6 +3,8 @@
 
 [On Eilenberg-MacLanes Spaces (Term paper for Math 272a) Xi Yin](https://web.archive.org/web/20180821213836/http://www.people.fas.harvard.edu/~xiyin/Site/Notes_files/AT.pdf)
 
+
+
 [Homotopy Theory Eilenberg-MacLane spaces and cohomology](https://uregina.ca/~franklam/Math527/Math527_0329.pdf)
 
 [[Fomenko,Fuchs]Homotopical_Topology(2016).pdf](https://www.cimat.mx/~gil/docencia/2020/topologia_diferencial/[Fomenko,Fuchs]Homotopical_Topology(2016).pdf)
@@ -43,3 +45,5 @@ Norman Steenrod, [Cohomology operations, and obstructions to extending continuou
 [VECTOR BUNDLES AND STIEFEL-WHITNEY CLASSES](https://math.uchicago.edu/~may/REU2023/REUPapers/Houston.pdf)
 
 https://analysis-situs.math.cnrs.fr/La-variete-dodecaedrique-de-Poincare-comme-revetement-de-l-hypersphere-ramifie-au-dessus-du-noeud.html
+
+[BORDISM: OLD AND NEW](https://web.ma.utexas.edu/users/dafr/bordism.pdf)
